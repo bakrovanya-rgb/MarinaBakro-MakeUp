@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marina Bakro Makeup</title>
+<meta name="description" content="Сайт Marina Bakro Makeup: макіяж, зачіски та барбер-послуги. Темно-сіре оформлення з плавною анімацією пасом волосся, перелік послуг і форма, що готує повідомлення для запису в Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@200;300;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#222327;--deep:#1b1c1f;--raise:#2c2e33;--line:#3d3f46;--mist:#aaacb3;--pearl:#efedea;--rose:#d8aaa4;--ease:cubic-bezier(.22,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--pearl);font:400 16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;font-weight:300;line-height:1.15}
+h2{font-size:clamp(1.7rem,4vw,2.9rem);margin-bottom:1rem}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--pearl);font:500 .95rem Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:background .45s var(--ease),border-color .45s var(--ease),color .45s var(--ease),transform .45s var(--ease)}
+.btn:hover{border-color:var(--pearl);transform:translateY(-2px)}
+.btn.fill{background:var(--pearl);border-color:var(--pearl);color:var(--deep)}
+.btn.fill:hover{background:var(--rose);border-color:var(--rose)}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+body::after{content:"";position:fixed;inset:-50%;z-index:30;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+::selection{background:var(--rose);color:var(--deep)}
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:20;background:linear-gradient(90deg,var(--rose),var(--pearl));transform-origin:0 50%;transform:scaleX(0)}
+.glow{position:fixed;left:-260px;top:-260px;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:5;background:radial-gradient(circle,#d8aaa424,#d8aaa400 65%);mix-blend-mode:screen;opacity:0;transition:opacity .6s}
+header{transition:translate .6s var(--ease)}
+header.away{translate:0 -130%}
+header:focus-within{translate:0 0}
+header .bar{transition:background .5s,box-shadow .5s}
+header.solid .bar{background:#1f2023d9;box-shadow:0 16px 40px #0006}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--rose);scale:0 1;transition:scale .5s var(--ease)}
+nav a:hover::after,nav a[aria-current]::after{scale:1 1}
+nav a[aria-current]{color:var(--pearl)}
+.btn{position:relative;overflow:hidden;transition:background .45s var(--ease),border-color .45s var(--ease),color .45s var(--ease),transform .45s var(--ease),translate .5s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,#ffffff73 50%,transparent 65%);translate:-110% 0;transition:translate .8s var(--ease);pointer-events:none}
+.btn:hover::before{translate:110% 0}
+.btn:active{scale:.96}
+.hero h1 b{display:inline-block;font-weight:inherit}.hero h1 span{white-space:nowrap}
+.hero h1 span:last-child b{color:transparent;text-shadow:none;background:linear-gradient(180deg,#fff 25%,var(--rose) 90%);-webkit-background-clip:text;background-clip:text;padding-bottom:.08em}
+.ribbon{overflow:hidden;border-block:1px solid var(--line);padding:22px 0;background:var(--deep)}
+.ribbon div{display:flex;width:max-content;animation:run 36s linear infinite}
+.ribbon:hover div{animation-play-state:paused}
+.ribbon span{font:200 clamp(1.3rem,3vw,2.2rem) Unbounded,sans-serif;white-space:nowrap;padding-right:56px;color:var(--mist)}
+@keyframes run{to{transform:translateX(-50%)}}
+.say{padding:140px 0 30px}
+.say p{font:200 clamp(1.6rem,4.6vw,3.5rem)/1.35 Unbounded,sans-serif;letter-spacing:-.02em;max-width:19em}
+.say i{font-style:normal;transition:opacity .35s}
+.row{position:relative;isolation:isolate}
+.row::before{content:"";position:absolute;inset:0 -20px;z-index:-1;border-radius:24px;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),#d8aaa424,transparent 70%);opacity:0;transition:opacity .5s}
+.row:hover::before,.row:focus-within::before{opacity:1}
+.track{cursor:grab}
+.track.drag{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.shot{position:relative;overflow:hidden}
+.shot::before{content:"";position:absolute;inset:14px;border:1px solid #ffffff1f;border-radius:inherit;transition:inset .7s var(--ease)}
+.shot:hover::before{inset:8px}
+form{border:1px solid #ffffff10;box-shadow:0 40px 80px #0005}
+#preview{transition:border-color .4s}
+.orb{position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(90px);pointer-events:none;background:#d8aaa41c;animation:drift 18s ease-in-out infinite alternate}
+#services,#booking{position:relative;isolation:isolate;overflow:hidden}
+#services .orb{z-index:-1;right:-140px;top:60px}
+#booking .orb{z-index:-1;left:-160px;bottom:0;animation-delay:-8s}
+@keyframes drift{to{transform:translate(-80px,120px) scale(1.25)}}
+@media(max-width:560px){.say{padding:90px 0 10px}}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+
+<style>
+header{position:fixed;inset:14px 0 auto;z-index:10}
+header .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 8px 8px 24px;border:1px solid #ffffff14;border-radius:99px;background:#2a2c31a6;backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%)}
+.logo{font:500 .9rem Unbounded,sans-serif;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:28px}
+nav a{text-decoration:none;color:var(--mist);font-size:.92rem;transition:color .3s}
+nav a:hover{color:var(--pearl)}
+header .btn{min-height:42px;padding:0 20px}
+@media(max-width:760px){nav{display:none}}
+</style>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Marina Bakro</a>
+    <nav>
+      <a href="#services">Послуги</a>
+      <a href="#works">Роботи</a>
+      <a href="#booking">Запис</a>
+    </nav>
+    <a class="btn fill" href="#booking">Записатися</a>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding:140px 0 72px;overflow:hidden;background:radial-gradient(90% 70% at 80% 20%,#3a3c43 0%,var(--bg) 65%)}
+#strands{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.hero .wrap{position:relative;pointer-events:none}
+.hero h1{font-weight:200;font-size:clamp(3.4rem,11vw,8.6rem);line-height:.98;letter-spacing:-.035em;margin-bottom:28px;text-shadow:0 4px 40px var(--bg)}
+.hero h1 span{display:block}
+.hero p{max-width:34ch;font-size:1.12rem;color:var(--pearl);margin-bottom:32px;text-shadow:0 2px 16px var(--bg)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;pointer-events:auto}
+</style>
+<section class="hero" id="top">
+  <canvas id="strands" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1><span>Marina</span><span>Bakro</span></h1>
+    <p>Макіяж, зачіски та барберинг. Образ, у якому ви залишаєтесь собою.</p>
+    <div class="actions">
+      <a class="btn fill" href="#booking">Записатися</a>
+      <a class="btn" href="#services">Переглянути послуги</a>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div><span>Макіяж</span><span>Зачіски</span><span>Барберинг</span><span>Весільні образи</span><span>Локони та хвилі</span><span>Оформлення бороди</span><span>Макіяж</span><span>Зачіски</span><span>Барберинг</span><span>Весільні образи</span><span>Локони та хвилі</span><span>Оформлення бороди</span></div></div>
+
+<section class="say">
+  <div class="wrap"><p id="say">Шкіра, що дихає. Волосся, що рухається разом з вами. Образ, у якому ви впізнаєте себе.</p></div>
+</section>
+
+<style>
+section.block{padding:110px 0}
+.intro{color:var(--mist);max-width:52ch;margin-bottom:40px}
+.tabs{position:relative;display:grid;grid-template-columns:repeat(3,1fr);max-width:480px;padding:5px;border-radius:99px;background:var(--deep);margin-bottom:28px}
+.tabs button{position:relative;z-index:1;border:0;background:none;color:var(--mist);font:500 .93rem Manrope,sans-serif;min-height:44px;border-radius:99px;cursor:pointer;transition:color .4s}
+.tabs button[aria-selected=true]{color:var(--deep)}
+.pill{position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 10px)/3);border-radius:99px;background:var(--pearl);transition:transform .6s var(--ease)}
+.panel[hidden]{display:none}
+.panel{animation:in .6s var(--ease)}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.row{display:grid;grid-template-columns:1fr auto;gap:8px 24px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:clamp(1.15rem,2.4vw,1.6rem);transition:transform .5s var(--ease),color .4s}
+.row p{color:var(--mist);font-size:.95rem}
+.row:hover h3{transform:translateX(10px);color:var(--rose)}
+.row .btn{grid-row:1/span 2;grid-column:2;min-height:44px;padding:0 20px}
+@media(max-width:560px){.row{grid-template-columns:1fr}.row .btn{grid-row:auto;grid-column:1;justify-self:start;margin-top:8px}section.block{padding:80px 0}}
+</style>
+<section class="block" id="services">
+  <span class="orb" aria-hidden="true"></span>
+  <div class="wrap">
+    <h2>Послуги</h2>
+    <p class="intro">Оберіть напрям і послугу. Вартість та тривалість уточнюйте під час запису.</p>
+    <div class="tabs" role="tablist" aria-label="Напрями">
+      <span class="pill"></span>
+      <button role="tab" id="t0" aria-controls="p0" aria-selected="true">Макіяж</button>
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="false">Зачіски</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false">Барбер</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0">
+      <div class="row"><h3>Денний макіяж</h3><p>Свіжий тон і м’які акценти на щодень.</p><button class="btn" data-pick="Денний макіяж">Обрати</button></div>
+      <div class="row"><h3>Вечірній макіяж</h3><p>Виразні очі або губи для особливої події.</p><button class="btn" data-pick="Вечірній макіяж">Обрати</button></div>
+      <div class="row"><h3>Весільний образ</h3><p>Стійкий макіяж, продуманий під сукню та світло.</p><button class="btn" data-pick="Весільний образ">Обрати</button></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+      <div class="row"><h3>Укладка</h3><p>Об’єм і гладкість відповідно до довжини волосся.</p><button class="btn" data-pick="Укладка">Обрати</button></div>
+      <div class="row"><h3>Локони та хвилі</h3><p>Від легкої текстури до голлівудської хвилі.</p><button class="btn" data-pick="Локони та хвилі">Обрати</button></div>
+      <div class="row"><h3>Святкова зачіска</h3><p>Зібрані та напівзібрані образи.</p><button class="btn" data-pick="Святкова зачіска">Обрати</button></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+      <div class="row"><h3>Чоловіча стрижка</h3><p>Форма з урахуванням росту волосся та рис обличчя.</p><button class="btn" data-pick="Чоловіча стрижка">Обрати</button></div>
+      <div class="row"><h3>Оформлення бороди</h3><p>Чіткий контур і догляд.</p><button class="btn" data-pick="Оформлення бороди">Обрати</button></div>
+      <div class="row"><h3>Стрижка та борода</h3><p>Повний образ за один візит.</p><button class="btn" data-pick="Стрижка та борода">Обрати</button></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.works{background:var(--deep)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px}
+.head h2{margin:0}
+.arrows{display:flex;gap:10px}
+.arrows .btn{width:52px;padding:0;font-size:1.2rem}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:max(20px,(100% - 1120px)/2);scroll-padding-inline:max(20px,(100% - 1120px)/2)}
+.track::-webkit-scrollbar{display:none}
+.shot{flex:0 0 min(340px,78%);min-width:0;aspect-ratio:3/4;scroll-snap-align:start;border-radius:170px 170px 24px 24px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;background:radial-gradient(120% 80% at var(--x,30%) var(--y,20%),var(--c),#2a2c31 70%);border:1px solid #ffffff12;transition:border-radius .7s var(--ease),transform .7s var(--ease)}
+.shot:hover{border-radius:24px 24px 170px 170px;transform:translateY(-6px)}
+.shot h3{font-size:1.15rem}
+.shot p{color:var(--mist);font-size:.85rem}
+</style>
+<section class="block works" id="works">
+  <div class="wrap head">
+    <h2>Роботи</h2>
+    <div class="arrows">
+      <button class="btn" id="prev" aria-label="Попередні роботи">‹</button>
+      <button class="btn" id="next" aria-label="Наступні роботи">›</button>
+    </div>
+  </div>
+  <div class="track" id="track">
+    <div class="shot" style="--c:#8d6865"><h3>Денний макіяж</h3><p>Місце для фото</p></div>
+    <div class="shot" style="--c:#6b6e7a;--x:70%"><h3>Вечірній образ</h3><p>Місце для фото</p></div>
+    <div class="shot" style="--c:#96807a;--y:35%"><h3>Весільна зачіска</h3><p>Місце для фото</p></div>
+    <div class="shot" style="--c:#5f6c70;--x:60%"><h3>Локони та хвилі</h3><p>Місце для фото</p></div>
+    <div class="shot" style="--c:#77706a"><h3>Чоловіча стрижка</h3><p>Місце для фото</p></div>
+  </div>
+</section>
+
+<style>
+.book{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.book ol{list-style:none;counter-reset:s;margin-top:28px}
+.book li{counter-increment:s;display:flex;gap:18px;padding:14px 0;color:var(--mist)}
+.book li::before{content:counter(s);flex:0 0 32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--pearl);font-size:.85rem}
+form{background:var(--raise);border-radius:32px;padding:clamp(22px,4vw,40px);display:grid;gap:18px}
+label{display:grid;gap:8px;font-size:.88rem;color:var(--mist)}
+input,select,textarea{width:100%;min-width:0;background:var(--deep);color:var(--pearl);border:1px solid transparent;border-radius:16px;padding:14px 16px;font:400 1rem Manrope,sans-serif;transition:border-color .4s}
+input:focus,select:focus,textarea:focus{border-color:var(--rose)}
+textarea{resize:vertical;min-height:90px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#preview{white-space:pre-wrap;overflow-wrap:anywhere;border-left:2px solid var(--rose);padding-left:16px;font-size:.93rem}
+#status{min-height:1.6em;color:var(--rose);font-size:.9rem}
+@media(max-width:860px){.book{grid-template-columns:1fr;gap:40px}}
+@media(max-width:480px){.two{grid-template-columns:1fr}}
+</style>
+<section class="block" id="booking">
+  <span class="orb" aria-hidden="true"></span>
+  <div class="wrap book">
+    <div>
+      <h2>Запис</h2>
+      <p class="intro">Заповніть форму, і сайт складе готове повідомлення для Instagram.</p>
+      <ol>
+        <li>Оберіть послугу та бажану дату.</li>
+        <li>Натисніть «Скопіювати й відкрити Instagram».</li>
+        <li>Вставте текст у чат і надішліть. Запис діє після підтвердження майстра.</li>
+      </ol>
+    </div>
+    <form id="form">
+      <label>Ваше ім’я<input id="name" autocomplete="given-name" placeholder="Олена"></label>
+      <label>Послуга
+        <select id="service">
+          <option>Денний макіяж</option><option>Вечірній макіяж</option><option>Весільний образ</option>
+          <option>Укладка</option><option>Локони та хвилі</option><option>Святкова зачіска</option>
+          <option>Чоловіча стрижка</option><option>Оформлення бороди</option><option>Стрижка та борода</option>
+        </select>
+      </label>
+      <div class="two">
+        <label>Дата<input type="date" id="date"></label>
+        <label>Час<input type="time" id="time"></label>
+      </div>
+      <label>Побажання<textarea id="note" placeholder="Наприклад, образ на випускний"></textarea></label>
+      <p id="preview"></p>
+      <a class="btn fill" id="send" href="https://ig.me/m/_marina_bakro_makeup" target="_blank" rel="noopener">Скопіювати й відкрити Instagram</a>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:64px 0 40px}
+footer .big{display:block;font:200 clamp(1.4rem,5vw,3.6rem)/1.2 Unbounded,sans-serif;text-decoration:none;overflow-wrap:anywhere;transition:color .4s}
+footer .big:hover{color:var(--rose)}
+footer p{color:var(--mist);margin-top:18px;font-size:.9rem}
+</style>
+<footer>
+  <div class="wrap">
+    <a class="big" href="https://www.instagram.com/_marina_bakro_makeup" target="_blank" rel="noopener">@_marina_bakro_makeup</a>
+    <p>Marina Bakro Makeup, 2026</p>
+  </div>
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+const tabs = [...document.querySelectorAll('[role=tab]')];
+const pill = document.querySelector('.pill');
+function openTab(i) {
+  tabs.forEach((t, n) => {
+    t.setAttribute('aria-selected', n === i);
+    t.tabIndex = n === i ? 0 : -1;
+    $('p' + n).hidden = n !== i;
+  });
+  pill.style.transform = `translateX(${i * 100}%)`;
+}
+tabs.forEach((t, i) => {
+  t.tabIndex = i ? -1 : 0;
+  t.addEventListener('click', () => openTab(i));
+  t.addEventListener('keydown', e => {
+    const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!step) return;
+    const next = (i + step + tabs.length) % tabs.length;
+    openTab(next);
+    tabs[next].focus();
+  });
+});
+
+function message() {
+  const d = $('date').value.split('-').reverse().join('.');
+  const lines = ['Вітаю! Хочу записатися.', 'Послуга: ' + $('service').value];
+  if ($('name').value.trim()) lines.push('Ім’я: ' + $('name').value.trim());
+  if (d) lines.push('Дата: ' + d);
+  if ($('time').value) lines.push('Час: ' + $('time').value);
+  if ($('note').value.trim()) lines.push('Побажання: ' + $('note').value.trim());
+  return lines.join('\n');
+}
+function refresh() {
+  $('preview').textContent = message();
+  $('status').textContent = '';
+}
+$('form').addEventListener('input', refresh);
+$('form').addEventListener('change', refresh);
+$('form').addEventListener('submit', e => e.preventDefault());
+refresh();
+document.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => {
+  $('service').value = b.dataset.pick;
+  $('service').dispatchEvent(new Event('input', { bubbles: true }));
+  $('booking').scrollIntoView();
+}));
+$('send').addEventListener('click', () => {
+  const fail = () => $('status').textContent = 'Не вдалося скопіювати. Виділіть текст повідомлення вручну.';
+  try {
+    navigator.clipboard.writeText(message()).then(() => $('status').textContent = 'Повідомлення скопійовано. Вставте його в чат.', fail);
+  } catch { fail(); }
+});
+
+const track = $('track');
+const slide = dir => track.scrollBy({ left: dir * (track.firstElementChild.offsetWidth + 18), behavior: 'smooth' });
+$('prev').addEventListener('click', () => slide(-1));
+$('next').addEventListener('click', () => slide(1));
+track.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') slide(1);
+  if (e.key === 'ArrowLeft') slide(-1);
+});
+track.tabIndex = 0;
+
+const canvas = $('strands');
+const ctx = canvas.getContext('2d');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mouse = { x: -999, y: -999, tx: -999, ty: -999 };
+let w = 0, h = 0, seen = true, frame = 0;
+function size() {
+  const r = canvas.getBoundingClientRect(), k = Math.min(devicePixelRatio || 1, 2);
+  w = r.width; h = r.height;
+  canvas.width = w * k; canvas.height = h * k;
+  ctx.setTransform(k, 0, 0, k, 0, 0);
+  if (still) draw(performance.now());
+}
+let born = 0, energy = 0;
+function draw(time) {
+  const s = time / 4200, narrow = w < 700, count = narrow ? 90 : 170;
+  born = born || time;
+  const t = still ? 1 : Math.min((time - born) / 2400, 1);
+  const grow = 1 - Math.pow(1 - t, 3);
+  ctx.clearRect(0, 0, w, h);
+  mouse.x += (mouse.tx - mouse.x) * .07;
+  mouse.y += (mouse.ty - mouse.y) * .07;
+  energy *= .95;
+  const x0 = w * (narrow ? .02 : .16), shine = .5 + Math.sin(s * .9) * .2;
+  const paint = alpha => {
+    const g = ctx.createLinearGradient(x0, 0, w, 0);
+    g.addColorStop(0, 'rgba(239,237,234,0)');
+    g.addColorStop(shine - .18, `rgba(239,237,234,${alpha * .55})`);
+    g.addColorStop(shine, `rgba(255,248,244,${alpha})`);
+    g.addColorStop(shine + .22, `rgba(216,170,164,${alpha * .9})`);
+    g.addColorStop(1, 'rgba(216,170,164,.05)');
+    return g;
+  };
+  const soft = paint(.34), mid = paint(.6), bright = paint(1);
+  ctx.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < count; i++) {
+    const p = i / count, lead = i % 23 === 0;
+    ctx.strokeStyle = lead ? bright : i % 3 ? soft : mid;
+    ctx.lineWidth = lead ? 1.3 : .65;
+    ctx.beginPath();
+    for (let n = 0, last = Math.round(72 * grow); n <= last; n++) {
+      const u = n / 72;
+      const x = x0 + u * (w * 1.06 - x0) + Math.sin(u * 5 + p * 3 + s) * 26;
+      let y = h * (.02 + p * (narrow ? .22 : .36))
+        + Math.sin(u * 4.2 - s * 1.3 + p * 2.4) * h * .11 * (.3 + u)
+        + Math.sin(u * 9 + s + p * 9) * (7 + energy * 10)
+        + u * u * h * (narrow ? .12 : .24);
+      const dx = x - mouse.x, dy = y - mouse.y;
+      const push = Math.exp(-(dx * dx + dy * dy) / 16000);
+      y += (dy >= 0 ? 1 : -1) * push * (48 + energy * 40);
+      n ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+    }
+    ctx.stroke();
+  }
+  ctx.globalCompositeOperation = 'source-over';
+}
+function loop(t) {
+  draw(t);
+  frame = seen && !still ? requestAnimationFrame(loop) : 0;
+}
+const hero = canvas.parentElement;
+hero.addEventListener('pointermove', e => {
+  const r = canvas.getBoundingClientRect();
+  mouse.tx = e.clientX - r.left;
+  mouse.ty = e.clientY - r.top;
+});
+hero.addEventListener('pointerleave', () => { mouse.tx = mouse.ty = -999; });
+new ResizeObserver(size).observe(canvas);
+new IntersectionObserver(([e]) => {
+  seen = e.isIntersecting;
+  if (seen && !frame && !still) frame = requestAnimationFrame(loop);
+}).observe(canvas);
+size();
+
+const ease = 'cubic-bezier(.22,.8,.2,1)';
+const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+hero.addEventListener('pointermove', e => { energy = Math.min(1, energy + Math.hypot(e.movementX, e.movementY) / 260); });
+
+const title = document.querySelector('.hero h1');
+title.setAttribute('aria-label', 'Marina Bakro');
+let order = 0;
+title.querySelectorAll('span').forEach(line => {
+  const letters = [...line.textContent].map(c => {
+    const b = document.createElement('b');
+    b.textContent = c;
+    b.setAttribute('aria-hidden', 'true');
+    return b;
+  });
+  line.replaceChildren(...letters);
+  if (!still) letters.forEach(b => b.animate(
+    [{ opacity: 0, translate: '0 .55em', filter: 'blur(14px)' }, { opacity: 1, translate: '0 0', filter: 'blur(0)' }],
+    { duration: 1300, delay: 200 + order++ * 75, easing: ease, fill: 'backwards' }));
+});
+if (!still) document.querySelectorAll('.hero p, .actions').forEach((el, i) => el.animate(
+  [{ opacity: 0, translate: '0 24px' }, { opacity: 1, translate: '0 0' }],
+  { duration: 1100, delay: 1000 + i * 150, easing: ease, fill: 'backwards' }));
+
+if (!still) {
+  const reveal = new IntersectionObserver(entries => {
+    let k = 0;
+    entries.forEach(({ isIntersecting, target }) => {
+      if (!isIntersecting) return;
+      reveal.unobserve(target);
+      target.style.opacity = '';
+      target.animate(
+        [{ opacity: 0, translate: '0 44px', filter: 'blur(10px)' }, { opacity: 1, translate: '0 0', filter: 'blur(0)' }],
+        { duration: 1100, delay: k++ * 110, easing: ease, fill: 'backwards' });
+    });
+  }, { rootMargin: '0px 0px -6% 0px' });
+  document.querySelectorAll('.block h2, .intro, .tabs, .row, .head .arrows, #track, .book li, form, footer .big').forEach(el => {
+    el.style.opacity = 0;
+    reveal.observe(el);
+  });
+}
+
+const say = $('say');
+const parts = say.textContent.split(' ').map(word => {
+  const i = document.createElement('i');
+  i.textContent = word;
+  return i;
+});
+say.replaceChildren(...parts.flatMap(i => [i, ' ']));
+
+const head = document.querySelector('header');
+const bar = document.querySelector('.progress');
+const content = hero.querySelector('.wrap');
+let lastY = scrollY;
+function onScroll() {
+  const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+  head.classList.toggle('solid', y > 40);
+  if (Math.abs(y - lastY) > 6) {
+    head.classList.toggle('away', y > lastY && y > 400);
+    lastY = y;
+  }
+  if (!still) {
+    const k = Math.min(y / hero.offsetHeight, 1);
+    content.style.translate = `0 ${k * 90}px`;
+    content.style.opacity = 1 - k * .9;
+    canvas.style.translate = `0 ${k * 160}px`;
+  }
+  const r = say.getBoundingClientRect();
+  const read = still ? 1 : Math.max(0, Math.min(1, (innerHeight * .88 - r.top) / (innerHeight * .5)));
+  parts.forEach((i, n) => i.style.opacity = n < read * parts.length ? 1 : .16);
+}
+addEventListener('scroll', onScroll, { passive: true });
+addEventListener('resize', onScroll);
+onScroll();
+
+const links = [...document.querySelectorAll('nav a')];
+const spy = new IntersectionObserver(entries => entries.forEach(e => {
+  const a = links.find(l => l.hash === '#' + e.target.id);
+  if (e.isIntersecting) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+}), { rootMargin: '-45% 0px -50% 0px' });
+links.forEach(a => spy.observe($(a.hash.slice(1))));
+
+document.querySelectorAll('.row, .shot').forEach(el => el.addEventListener('pointermove', e => {
+  const r = el.getBoundingClientRect();
+  const x = e.clientX - r.left, y = e.clientY - r.top;
+  if (el.classList.contains('shot')) {
+    el.style.setProperty('--x', x / r.width * 100 + '%');
+    el.style.setProperty('--y', y / r.height * 100 + '%');
+  } else {
+    el.style.setProperty('--mx', x + 20 + 'px');
+    el.style.setProperty('--my', y + 'px');
+  }
+}));
+
+if (fine && !still) {
+  document.querySelectorAll('.btn').forEach(b => {
+    b.addEventListener('pointermove', e => {
+      const r = b.getBoundingClientRect();
+      b.style.translate = `${(e.clientX - r.left - r.width / 2) * .12}px ${(e.clientY - r.top - r.height / 2) * .2}px`;
+    });
+    b.addEventListener('pointerleave', () => b.style.translate = '');
+  });
+  const glow = document.querySelector('.glow');
+  let gx = 0, gy = 0, px = 0, py = 0, moving = 0;
+  const follow = () => {
+    px += (gx - px) * .09;
+    py += (gy - py) * .09;
+    glow.style.transform = `translate(${px}px, ${py}px)`;
+    moving = Math.abs(gx - px) + Math.abs(gy - py) > .5 ? requestAnimationFrame(follow) : 0;
+  };
+  addEventListener('pointermove', e => {
+    gx = e.clientX;
+    gy = e.clientY;
+    glow.style.opacity = 1;
+    if (!moving) moving = requestAnimationFrame(follow);
+  });
+  document.documentElement.addEventListener('pointerleave', () => glow.style.opacity = 0);
+}
+
+let grab = null;
+track.addEventListener('pointerdown', e => {
+  if (e.pointerType !== 'mouse' || e.button) return;
+  grab = { x: e.clientX, left: track.scrollLeft, last: e.clientX, speed: 0 };
+  track.classList.add('drag');
+  track.setPointerCapture(e.pointerId);
+});
+track.addEventListener('pointermove', e => {
+  if (!grab) return;
+  grab.speed = e.clientX - grab.last;
+  grab.last = e.clientX;
+  track.scrollLeft = grab.left - (e.clientX - grab.x);
+});
+const release = () => {
+  if (!grab) return;
+  const step = track.firstElementChild.offsetWidth + 18;
+  const goal = Math.round((track.scrollLeft - grab.speed * 12) / step) * step;
+  grab = null;
+  track.scrollTo({ left: goal, behavior: 'smooth' });
+  setTimeout(() => { if (!grab) track.classList.remove('drag'); }, 600);
+};
+track.addEventListener('pointerup', release);
+track.addEventListener('pointercancel', release);
+</script>
+</body>
+</html>
